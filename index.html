@@ -276,6 +276,7 @@
     .project-demo figcaption { font-size:13px; font-weight:600; color:#484a47; }
     .project-demo-frame { display:block; width:100%; aspect-ratio:16 / 9; border:0; border-radius:15px; background:#17191c; }
     .project-demo-link { font-size:13px; color:#484a47; justify-self:start; text-decoration:underline; text-underline-offset:3px; }
+    .project-research-keywords { display:grid; gap:4px; margin-top:5px; }
   </style>
 </head>
 <body>
@@ -498,7 +499,8 @@
         title:'VGI Lab UROP Program',
         paragraphs:[
           'Egocentric Vision과 Deep Learning을 기반으로 인간의 움직임과 주변 환경을 복원하는 3D Computer Vision 연구에 참여하고 있습니다.'
-        ]
+        ],
+        researchKeywords: "3D Computer Vision · Egocentric Vision · Deep Learning · Human Motion Recovery · Human Mesh Reconstruction · LiDAR · SLAM · Point Cloud Registration · Multimodal Fusion · SMPL-X · MANO · Hand Reconstruction · Human–Robot Interaction"
       }
     };
 
@@ -548,6 +550,18 @@
         paragraph.textContent = text;
         expandedContent.append(paragraph);
       });
+      if (detail.researchKeywords) {
+        const section = document.createElement('div');
+        section.className = 'project-research-keywords';
+        const heading = document.createElement('p');
+        const strong = document.createElement('strong');
+        strong.textContent = 'Research & Technical Keywords';
+        heading.append(strong);
+        const keywords = document.createElement('p');
+        keywords.textContent = detail.researchKeywords;
+        section.append(heading, keywords);
+        expandedContent.append(section);
+      }
       if (detail.links?.length) {
         const links = document.createElement("div");
         links.className = "project-detail-links";
