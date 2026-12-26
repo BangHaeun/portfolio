@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#ffffff" />
-  <meta name="description" content="현실의 신호를 AI와 신호처리로 해석해 사람과 기술의 상호작용을 설계하는 HCI Engineer 방하은의 포트폴리오입니다." />
-  <title>Portfolio</title>
+  <meta name="description" content="사람을 중심으로 센싱, AI, 인터페이스와 사용자 경험을 연결하는 시스템 설계 및 구현 포트폴리오입니다." />
+  <title>Bang Haeun | Human-Centered Systems Engineering</title>
   <style>
     :root {
       --paper: #f2f1ec;
@@ -259,6 +259,18 @@
       .project-group .project, .project-expanded-content { transition:none !important; }
     }
 
+    .focus-keywords { display:flex; flex-wrap:wrap; gap:8px; margin-top:22px; max-width:840px; }
+    .focus-keywords span { border:1px solid rgba(17,17,17,.13); border-radius:999px; padding:6px 11px; color:#555; font-size:12px; line-height:1.35; background:rgba(255,255,255,.52); }
+    .system-cover { display:grid; place-items:center; padding:22px; background:linear-gradient(145deg,#e7eef2,#fafaf6) !important; }
+    .system-cover.wow-cover { background:linear-gradient(145deg,#ece9f5,#f8f8fc) !important; }
+    .system-cover.ces-cover { background:linear-gradient(145deg,#e5ece4,#f8f8f5) !important; }
+    .system-cover-inner { display:grid; gap:12px; width:100%; text-align:left; padding:clamp(5px,2vw,24px); color:#222; }
+    .system-cover-inner span { font-size:10px; letter-spacing:.12em; color:#666; }
+    .system-cover-inner strong { font-size:clamp(21px,3.2vw,40px); line-height:1.13; letter-spacing:-.055em; font-weight:550; overflow-wrap:anywhere; }
+    .system-cover-inner small { font-size:12px; line-height:1.5; color:#626662; }
+    .project-detail-links { display:flex; gap:12px; flex-wrap:wrap; }
+    .project-detail-links a { border-bottom:1px solid currentColor; color:#484a47; padding-bottom:3px; font-size:14px; }
+    @media(max-width:760px) { .focus-keywords { margin-top:15px; gap:6px; } .focus-keywords span { font-size:11px; padding:5px 8px; } .vision-main { overflow-wrap:anywhere; } }
   </style>
 </head>
 <body>
@@ -267,8 +279,8 @@
       <div class="cloud-field" aria-hidden="true"><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span><span class="cloud cloud-three"></span></div>
       <div class="hero-copy">
         <p class="portfolio-label">PORTFOLIO</p>
-        <h1 id="vision-title"><span class="vision-lead">현실의 신호를 디지털로 해석하고</span><span class="vision-main">사람과 기술의 상호작용을 설계하는</span><span class="vision-main">HCI Engineer</span></h1>
-        <p class="hero-description">HCI 관점에서 음성·제스처·생체신호 같은 현실의 입력을 AI와 신호처리로 해석하고,<br>XR의 시각·공간·촉각 피드백으로 연결하는 인터페이스를 구현합니다.<br>센서·AI·XR을 연결해 사람이 디지털 환경과 자연스럽게 상호작용하는 미래를 그려나갑니다.</p>
+        <h1 id="vision-title"><span class="vision-lead">사람을 중심으로 기술과 경험을 연결하는</span><span class="vision-main">Human-Centered</span><span class="vision-main">Systems Engineering</span></h1>
+        <p class="hero-description">사용자의 행동과 요구를 이해하고, 현실의 입력을 센싱과 AI로 해석하며, 그 결과를 인터페이스와 피드백으로 연결하는 시스템을 설계합니다.<br>개별 기술의 구현뿐 아니라 사용자 경험, 시스템 아키텍처, 실제 환경에서의 동작까지 함께 탐구합니다.</p><div class="focus-keywords" aria-label="관심 분야"><span>Intelligent Systems</span><span>Sensing &amp; Perception</span><span>Human–Computer Interaction</span><span>UX &amp; System Design</span></div>
         <div class="hero-id"><strong>방하은</strong><span>서울대학교 자유전공학부</span><span>컴퓨터공학 · 정보문화학 전공</span></div>
       </div>
     </section>
@@ -277,7 +289,7 @@
       <div class="experience-year">
         <time>2025</time>
         <div class="experience-items">
-          <article class="experience-item"><h3>CES · Syncly × BLendee</h3><p>미국 실리콘밸리·스탠퍼드·버클리·CES의 기술·창업 현장 탐방과 팀 창업 아이디어 피칭을 담은 6개월 프로그램</p></article>
+          <article class="experience-item"><h3>CES · Syncly × BLendee</h3><p>미국 기술·창업 현장 탐방과 팀 창업 아이디어 피칭을 담은 6개월 프로그램. 앱의 전반적인 UX 기획 담당</p></article>
           <article class="experience-item"><h3>XR 탐험단</h3><p>일본 XR 현장 조사와 테마파크 기반 IP 확장 제안</p></article>
           <article class="experience-item"><h3>VR &lt;층&gt;</h3><p>층간소음의 양쪽 입장을 차례로 체험하는 공감형 VR 콘텐츠</p></article>
           <article class="experience-item"><h3>VR &lt;판소리를 경험하다&gt;</h3><p>&lt;수궁가&gt;의 소리와 감각 정보를 Unreal 기반 시각·인터랙티브 전시로 확장</p></article>
@@ -294,41 +306,41 @@
           <article class="experience-item"><h3>제7회 국립재활원 보조기기 해커톤</h3><p>프로젝트 ‘실타래’ — strain sensor와 IMU 기반 장갑 마우스 · 최우수상</p></article>
           <article class="experience-item"><h3>XREAL XR&amp;AI Hackathon</h3><p>청각 피드백이 제한된 사용자를 위한 XR 발음 학습 서비스 · 10기 최우수상</p></article>
           <article class="experience-item"><h3>VGI Lab UROP Program <span class="current-label">현재</span></h3><p>PromptHMR 기반 3D 인체 추정 결과를 EgoHTR 정답 데이터와 비교·평가하는 연구 진행 중</p></article>
+          <article class="experience-item"><h3>Phantom Sea Explorer</h3><p>IR 지도 센싱과 규칙 기반 중개 AI를 연결한 Unity 인터랙티브 시스템</p></article>
+          <article class="experience-item"><h3>WoW Signal</h3><p>멀티모달 인터랙션 시스템의 기술 설계·구현·인식 개선 및 웹 배포</p></article>
         </div>
       </div>
     </section>
 
     <section class="projects" id="projects" aria-label="프로젝트">
       <div class="projects-heading"><h2>Main Projects</h2></div>
-<section class="project-group" aria-labelledby="hackathons-heading">
-        <div class="project-group-heading"><h3 id="hackathons-heading">Hackathons</h3></div>
-        <div class="project-group-list" id="hackathons-projects" tabindex="0">
-          <article class="project" data-project="assistive-mouse" role="button" tabindex="0" aria-expanded="false" aria-label="제7회 국립재활원 보조기기 해커톤 상세 설명 보기">
-            <div class="project-visual"><img src="assets/assistive-glove-design.webp" alt="실타래 웨어러블 장갑 마우스 구성 시안"></div>
-            <div class="project-info"><h4 class="project-title">제7회 국립재활원 보조기기 해커톤</h4><p class="project-summary">장갑 센서 입력을 분석해 조명 등 생활 기기로 연결한 IoT 제어 · 최우수상</p></div>
-          </article>
-          <article class="project" data-project="xr-speech" role="button" tabindex="0" aria-expanded="false" aria-label="XREAL XR&AI Hackathon 상세 설명 보기">
-            <div class="project-visual"><img src="assets/xreal-pronunciation.webp" alt="XR 공간에서 발음 연습 피드백을 확인하는 화면"></div>
-            <div class="project-info"><h4 class="project-title">XREAL XR&amp;AI Hackathon</h4><p class="project-summary">STT·음성 지표 분석 결과를 XR 시각 피드백과 가상 발표 연습으로 연결한 학습 인터페이스 · 10기 최우수상</p></div>
-          </article>
+      <section class="project-group" aria-labelledby="intelligent-heading">
+        <div class="project-group-heading"><h3 id="intelligent-heading">Intelligent Systems</h3><p>AI 기반 인식·의도 해석·시스템 통합</p></div>
+        <div class="project-group-list" id="intelligent-projects" tabindex="0">
+          <article class="project" data-project="phantom" role="button" tabindex="0" aria-expanded="false" aria-label="Phantom Sea Explorer 상세 설명 보기"><div class="project-visual system-cover phantom-cover"><div class="system-cover-inner"><span>MEDIATOR AI · SENSING</span><strong>Perception → Intent → Action</strong><small>IR tracking / State machine / Unity</small></div></div><div class="project-info"><h4 class="project-title">Phantom Sea Explorer</h4><p class="project-summary">반복적인 지도 센싱 실험과 맥락 기반 중개 AI를 통해 물리적 행동을 게임 입력으로 연결한 인터랙티브 시스템</p></div></article>
+          <article class="project" data-project="wow" role="button" tabindex="0" aria-expanded="false" aria-label="WoW Signal 상세 설명 보기"><div class="project-visual system-cover wow-cover"><div class="system-cover-inner"><span>MULTIMODAL AI · SYSTEM INTEGRATION</span><strong>Vision · Language · Gesture</strong><small>CLIP / MediaPipe / Gemini / FastAPI</small></div></div><div class="project-info"><h4 class="project-title">WoW Signal</h4><p class="project-summary">시각·언어·제스처를 결합한 전체 시스템 설계와 구현, CLIP 인식 성능 분석 및 웹 배포</p></div></article>
         </div>
       </section>
-      <section class="project-group" aria-labelledby="labwork-heading">
-        <div class="project-group-heading"><h3 id="labwork-heading">Lab Work</h3></div>
-        <div class="project-group-list" id="lab-projects" tabindex="0">
-          <article class="project" data-project="bmil" role="button" tabindex="0" aria-expanded="false" aria-label="B-MIL Lab Internship 상세 설명 보기">
-            <div class="project-visual"><img src="assets/bmil-utm.jpg" alt="UTM에서 strain sensor를 인장하며 저항 변화를 측정한 실험"></div>
-            <div class="project-info"><h4 class="project-title">B-MIL Lab Internship</h4><p class="project-summary">미래 HCI/HMI 인터페이스로서의 BMI 경험과 센서 제작·실험, Arduino 연동 및 재료·공정의 중요성 탐구</p></div>
-          </article>
+      <section class="project-group" aria-labelledby="sensing-heading">
+        <div class="project-group-heading"><h3 id="sensing-heading">Sensing &amp; Perception</h3><p>센서 신호와 현실 세계의 데이터를 해석하는 연구 및 실험</p></div>
+        <div class="project-group-list" id="sensing-projects" tabindex="0">
           <article class="project" data-project="vgi" role="button" tabindex="0" aria-expanded="false" aria-label="VGI Lab UROP Program 상세 설명 보기">
             <div class="project-visual"><img src="assets/vgi-mesh-compare.jpg" alt="EgoHTR GT와 PromptHMR 추정 human mesh 비교"></div>
             <div class="project-info"><h4 class="project-title">VGI Lab UROP Program</h4><p class="project-summary">Egocentric human mesh 생성 파이프라인을 구축하고, XR·피지컬 컴퓨팅 인터랙션에 활용할 방향을 탐색 (진행중)</p></div>
           </article>
+          <article class="project" data-project="bmil" role="button" tabindex="0" aria-expanded="false" aria-label="B-MIL Lab Internship 상세 설명 보기">
+            <div class="project-visual"><img src="assets/bmil-utm.jpg" alt="UTM에서 strain sensor를 인장하며 저항 변화를 측정한 실험"></div>
+            <div class="project-info"><h4 class="project-title">B-MIL Lab Internship</h4><p class="project-summary">미래 HCI/HMI 인터페이스로서의 BMI 경험과 센서 제작·실험, Arduino 연동 및 재료·공정의 중요성 탐구</p></div>
+          </article>
         </div>
       </section>
-      <section class="project-group" aria-labelledby="ar-projects-heading">
-        <div class="project-group-heading"><h3 id="ar-projects-heading">AR Projects</h3></div>
-        <div class="project-group-list" id="ar-projects" tabindex="0">
+      <section class="project-group" aria-labelledby="interaction-heading">
+        <div class="project-group-heading"><h3 id="interaction-heading">Human–Computer Interaction</h3><p>사용자의 행동을 물리적·디지털 피드백과 연결하는 인터페이스</p></div>
+        <div class="project-group-list" id="interaction-projects" tabindex="0">
+          <article class="project" data-project="assistive-mouse" role="button" tabindex="0" aria-expanded="false" aria-label="제7회 국립재활원 보조기기 해커톤 상세 설명 보기">
+            <div class="project-visual"><img src="assets/assistive-glove-design.webp" alt="실타래 웨어러블 장갑 마우스 구성 시안"></div>
+            <div class="project-info"><h4 class="project-title">제7회 국립재활원 보조기기 해커톤</h4><p class="project-summary">장갑 센서 입력을 분석해 조명 등 생활 기기로 연결한 IoT 제어 · 최우수상</p></div>
+          </article>
           <article class="project" data-project="ar-health-lock" role="button" tabindex="0" aria-expanded="false" aria-label="AR 자물쇠 상세 설명 보기">
             <div class="project-visual"><img src="assets/ar-lock-poster.webp" data-position="top" alt="걸음 수, AR 시각화, 실제 자물쇠 제어 흐름을 설명한 프로젝트 포스터"></div>
             <div class="project-info"><h4 class="project-title">AR 자물쇠</h4><p class="project-summary">걸음 수 목표를 채운 뒤 AR 마커를 가리면 실제 잠금장치가 열리는 인터랙션을 구현</p></div>
@@ -337,11 +349,6 @@
             <div class="project-visual"><img src="assets/ar-sprout.webp" alt="스마트폰 카메라 화면에 나타난 AR 새싹"></div>
             <div class="project-info"><h4 class="project-title">AR Sprout</h4><p class="project-summary">마커 추적의 유지·유실로 집중 상태를 표현한 AR 새싹 인터랙션 구현</p></div>
           </article>
-        </div>
-      </section>
-      <section class="project-group" aria-labelledby="vr-projects-heading">
-        <div class="project-group-heading"><h3 id="vr-projects-heading">VR Projects</h3></div>
-        <div class="project-group-list" id="vr-projects" tabindex="0">
           <article class="project" data-project="vr-floor" role="button" tabindex="0" aria-expanded="false" aria-label="VR 프로젝트 층 상세 설명 보기">
             <div class="project-visual"><img src="assets/vr-layer.webp" alt="VR 프로젝트 층의 야간 도시 장면"></div>
             <div class="project-info"><h4 class="project-title">VR 프로젝트 &lt;층&gt;</h4><p class="project-summary">공간 탐색·시점 전환·소리 연출로 층간소음의 양쪽 입장을 체험하는 VR 콘텐츠</p></div>
@@ -351,7 +358,18 @@
             <div class="project-info"><h4 class="project-title">VR &lt;판소리를 경험하다&gt;</h4><p class="project-summary">Unreal Engine에서 &lt;수궁가&gt;의 소리·사설·3D 에셋을 공간 탐색형 VR 경험으로 구성</p></div>
           </article>
         </div>
-      </section>    </section>
+      </section>
+      <section class="project-group" aria-labelledby="ux-design-heading">
+        <div class="project-group-heading"><h3 id="ux-design-heading">UX &amp; System Design</h3><p>사용자 경험과 기술 프레임워크의 기획·설계</p></div>
+        <div class="project-group-list" id="ux-design-projects" tabindex="0">
+          <article class="project" data-project="xr-speech" role="button" tabindex="0" aria-expanded="false" aria-label="XREAL XR&AI Hackathon 상세 설명 보기">
+            <div class="project-visual"><img src="assets/xreal-pronunciation.webp" alt="XR 공간에서 발음 연습 피드백을 확인하는 화면"></div>
+            <div class="project-info"><h4 class="project-title">XREAL XR&amp;AI Hackathon</h4><p class="project-summary">STT·음성 지표 분석 결과를 XR 시각 피드백과 가상 발표 연습으로 연결한 학습 인터페이스 · 10기 최우수상</p></div>
+          </article>
+          <article class="project" data-project="ces" role="button" tabindex="0" aria-expanded="false" aria-label="CES · Syncly × BLendee 상세 설명 보기"><div class="project-visual system-cover ces-cover"><div class="system-cover-inner"><span>UX &amp; SYSTEM DESIGN</span><strong>App experience</strong><small>User experience / Product planning</small></div></div><div class="project-info"><h4 class="project-title">CES · Syncly × BLendee</h4><p class="project-summary">팀 창업 아이디어에서 앱의 전반적인 UX 기획을 담당한 경험</p></div></article>
+        </div>
+      </section>
+    </section>
   </main>
 
   <script>
@@ -397,6 +415,9 @@
     } else projects.forEach(project => project.classList.add('visible'));
 
     const projectDetails = {
+      "phantom": {"title":"Phantom Sea Explorer","paragraphs":["키보드나 컨트롤러 같은 명시적인 입력 장치 없이 관람객의 자연스러운 행동을 해석해 게임에 연결하는 중개 AI 기반 인터랙티브 시스템입니다. 실물 한지 위에 손가락으로 항로를 그리고, 몸짓으로 항해합니다.","지도 입력 시스템: 반복적인 센싱 실험을 통해 Intel RealSense IR 영상에서 배경 차분 및 그림자 기반 손끝 후보를 검출하고, 칼만 필터와 게이팅을 적용해 위치를 예측·추적했습니다. 실물 지도와 게임 지도 사이의 좌표 변환, 이상점·고리 제거, RDP 경로 단순화 및 Chaikin 스무딩으로 손끝 궤적을 디지털 항로로 변환했습니다.","중개 AI 아키텍처: 센싱, 의도 해석, 실행을 분리했습니다. MediaPipe Pose와 지도 모듈은 관측값을 전달하고, Python 상태 머신이 현재 맥락을 종합하여 관람객의 참여 의사와 항로 입력 상태 등을 해석합니다. Unity는 UDP/JSON을 통해 해석된 이벤트를 받아 게임을 진행합니다. 의도 해석은 학습 모델이 아닌 규칙 기반으로 구현했습니다.","기술: Intel RealSense IR, OpenCV, Kalman Filter, Coordinate Transformation, Trajectory Processing, MediaPipe Pose, Python, State Machine, UDP/JSON, Unity, C#."]},
+      "wow": {"title":"WoW Signal","paragraphs":["공통 언어가 없는 외계인과 텍스트, 실제 물체, 손짓을 통해 소통하는 웹 기반 인터랙티브 게임입니다. 기술 설계부터 전반적인 시스템 구현과 배포까지 담당했습니다.","시스템 구현: JavaScript 프론트엔드와 FastAPI 백엔드를 연결해 외계어 변환 및 상호작용 로직, CLIP 기반 실시간 물체 인식, MediaPipe 기반 손하트 인식, Gemini 기반 최종 해독 의미 평가, 사전 기록과 반응 영상을 통합했습니다.","인식 개선: CLIP ViT-B/32의 Image Encoder로 참조 이미지 Memory Bank를 구축했습니다. 실시간 Cosine Similarity 모니터링과 PCA Feature Space 시각화, Similarity Matrix를 통해 오인식 원인을 분석했습니다. 입력 물체의 방향과 손 등 주변 특징에 의한 편향을 확인하고 참조 데이터를 재구성했으며, 동일 클래스의 연속 인식을 확인하는 Temporal Filtering으로 순간 오인식을 완화했습니다.","배포 및 최적화: 로컬 전시 환경과 웹 배포 환경을 구축하고 추론·서버 및 미디어·네트워크 최적화를 진행했습니다.","기술: Python, JavaScript, FastAPI, CLIP (ViT-B/32), Memory Bank, PCA, Cosine Similarity, Temporal Filtering, MediaPipe, Gemini, GitHub, Render."],"links":[{"label":"웹 데모","href":"https://wow-signal-final.onrender.com/"}]},
+      "ces": {"title":"CES · Syncly × BLendee","paragraphs":["미국 실리콘밸리, 스탠퍼드, 버클리 및 CES의 기술·창업 현장을 탐방하고 팀 창업 아이디어를 피칭하는 6개월 프로그램에 참여했습니다.","팀 프로젝트에서 앱의 전반적인 UX 기획을 담당했습니다. 이 경험은 기술을 구현하기 이전에 사용자가 어떤 방식으로 서비스와 상호작용할지, 앱의 전체적인 경험을 어떻게 구성할지를 설계한 경험입니다. 담당 범위는 UX 기획이며 앱 개발 경험으로 기재하지 않았습니다."]},
       'xr-speech': {
         title:'시각 피드백 기반 XR 발음 학습 서비스',
         paragraphs:[
@@ -495,6 +516,20 @@
         paragraph.textContent = text;
         expandedContent.append(paragraph);
       });
+      if (detail.links?.length) {
+        const links = document.createElement("div");
+        links.className = "project-detail-links";
+        detail.links.forEach(item => {
+          const link = document.createElement("a");
+          link.href = item.href;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = item.label + " ↗";
+          link.addEventListener("click", event => event.stopPropagation());
+          links.append(link);
+        });
+        expandedContent.append(links);
+      }
 
       project.classList.add('is-expanded');
       project.setAttribute('aria-expanded', 'true');
