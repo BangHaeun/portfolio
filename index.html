@@ -300,14 +300,14 @@
       <div class="experience-year">
         <time>2026</time>
         <div class="experience-items">
-          <article class="experience-item"><h3>한국장학재단 사회리더 멘토링<span class="experience-subtitle">Claude 기반 바이브 코딩</span></h3><p>평가 프레임워크 및 대화 로그 기반 협업 툴의 기획·구현</p></article>
+          <article class="experience-item"><h3>한국장학재단 사회리더 멘토링<span class="experience-subtitle">Claude 기반 바이브 코딩</span></h3><p>Claude Code를 활용한 개발 효율화와 AI Agent 활용 프레임워크 비교 및 AI 서비스 설계·구현</p></article>
           <article class="experience-item"><h3>확장현실디자인 · AR 프로젝트</h3><p><strong>AR Sprout</strong> 시야가 마커에 머무는 시간을 새싹 성장·보상·휴식 유도와 연결<br><strong>AR 자물쇠</strong> 걸음 수를 AR로 시각화하고 Arduino 잠금장치와 연동</p></article>
-          <article class="experience-item"><h3>B-MIL Lab Internship</h3><p>액체금속 마이크로구조 섬유 센서의 전기적 연결과 웨어러블 입력을 위한 실험 진행</p></article>
+          <article class="experience-item"><h3>B-MIL Lab Internship</h3><p>BCI/BMI와 웨어러블 인터페이스를 중심으로 센서 제작부터 신호처리 및 AI 기반 동작 인식까지 탐구</p></article>
           <article class="experience-item"><h3>제7회 국립재활원 보조기기 해커톤</h3><p>프로젝트 ‘실타래’ — strain sensor와 IMU 기반 장갑 마우스 · 최우수상</p></article>
           <article class="experience-item"><h3>XREAL XR&amp;AI Hackathon</h3><p>청각 피드백이 제한된 사용자를 위한 XR 발음 학습 서비스 · 10기 최우수상</p></article>
-          <article class="experience-item"><h3>VGI Lab UROP Program <span class="current-label">현재</span></h3><p>PromptHMR 기반 3D 인체 추정 결과를 EgoHTR 정답 데이터와 비교·평가하는 연구 진행 중</p></article>
-          <article class="experience-item"><h3>Phantom Sea Explorer</h3><p>IR 지도 센싱과 규칙 기반 중개 AI를 연결한 Unity 인터랙티브 시스템</p></article>
-          <article class="experience-item"><h3>WoW Signal</h3><p>멀티모달 인터랙션 시스템의 기술 설계·구현·인식 개선 및 웹 배포</p></article>
+          <article class="experience-item"><h3>VGI Lab UROP Program <span class="current-label">현재</span></h3><p>Egocentric Vision과 LiDAR 기반 Multimodal Fusion을 활용한 Human Motion Recovery 및 HRI용 데이터셋 구축 연구</p></article>
+          <article class="experience-item"><h3>Phantom Sea Explorer</h3><p>실물 지도와 신체 움직임을 활용한 중개 AI 기반 인터랙티브 항해 게임</p></article>
+          <article class="experience-item"><h3>WoW Signal</h3><p>멀티모달 AI를 활용한 외계 생명체 교신 인터랙티브 전시</p></article>
         </div>
       </div>
     </section>
@@ -336,7 +336,7 @@
           </article>
           <article class="project" data-project="vgi" role="button" tabindex="0" aria-expanded="false" aria-label="VGI Lab UROP Program 상세 설명 보기">
             <div class="project-visual"><img src="assets/vgi-mesh-compare.jpg" alt="EgoHTR GT와 PromptHMR 추정 human mesh 비교"></div>
-            <div class="project-info"><h4 class="project-title">VGI Lab UROP Program</h4><p class="project-summary">Egocentric human mesh 생성 파이프라인을 구축하고, XR·피지컬 컴퓨팅 인터랙션에 활용할 방향을 탐색 (진행중)</p></div>
+            <div class="project-info"><h4 class="project-title">VGI Lab UROP Program</h4><p class="project-summary">Egocentric Vision과 LiDAR 기반 Multimodal Fusion을 활용한 Human Motion Recovery 및 HRI용 데이터셋 구축 연구</p></div>
           </article>
         </div>
       </section>
@@ -492,10 +492,7 @@
       'vgi': {
         title:'VGI Lab UROP Program',
         paragraphs:[
-          'Meta Aria의 1인칭 영상에서 사람의 움직임을 3D human mesh로 복원하고, 이를 XR과 피지컬 컴퓨팅 인터랙션으로 확장하는 연구에 참여하였습니다.',
-          'HMR의 기본 구조와 PromptHMR의 추론 흐름을 익힌 뒤, 이를 Meta Aria 영상에 적용해 EgoHTR의 기준 데이터와 비교했습니다. 두 결과가 어긋나는 원인을 살펴보면서 모델 설정과 관절 기준의 차이를 파악했고, 각 결과의 생성 기준을 유지하면서 공통 관절 기준으로 비교하는 방식으로 조정해 차이를 줄였습니다. 이 경험을 바탕으로 egocentric human mesh 파이프라인을 구축하고, 이를 XR·피지컬 컴퓨팅 인터랙션에 활용할 방향을 탐색하고 있습니다.',
-          "구현 및 시스템 구성: Meta Aria 영상에 인체 복원 모델을 적용하고 EgoHTR 기준 데이터와 비교하는 파이프라인을 구성했습니다.",
-          "사용 기술 및 장비: Meta Aria Gen 2 Glasses, XGRIDS Lixel L2 Pro LiDAR, PromptHMR, SMPL-X, EgoHTR 기반 인체 복원·비교."
+          'Egocentric Vision과 Deep Learning을 기반으로 인간의 움직임과 주변 환경을 복원하는 3D Computer Vision 연구에 참여하고 있습니다.'
         ]
       }
     };
